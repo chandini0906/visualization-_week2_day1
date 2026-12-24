@@ -1,0 +1,13 @@
+stage,column,missing_values,missing_percentage,unique_values
+Before cleaning,date,0,0.0,10
+Before cleaning,customer,0,0.0,10
+Before cleaning,age,2,20.0,8
+Before cleaning,income,2,20.0,8
+Before cleaning,city,1,10.0,8
+Before cleaning,rating,2,20.0,4
+After cleaning,date,0,0.0,10
+After cleaning,customer,0,0.0,4
+After cleaning,age,0,0.0,9
+After cleaning,income,0,0.0,9
+After cleaning,city,0,0.0,2
+After cleaning,rating,0,0.0,5
